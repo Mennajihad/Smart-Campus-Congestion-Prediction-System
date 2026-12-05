@@ -1,0 +1,9 @@
+location_id,location_name,capacity
+L01,Main Cafeteria,150
+L02,University Library,200
+L03,Engineering Cafeteria,100
+L04,Registration Office,50
+L05,Student Services,40
+L06,Main Gate,300
+L07,Computer Labs,80
+L08,Medical Faculty Cafeteria,120
