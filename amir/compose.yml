@@ -1,0 +1,10 @@
+# Overlay for the repository's existing Kafka and MongoDB services.
+services:
+  dashboard:
+    environment:
+      BIND_ADDRESS: 0.0.0.0
+    healthcheck:
+      test: ["CMD", "java", "-cp", "/app/lib/*", "amir.Health"]
+      interval: 15s
+      timeout: 5s
+      retries: 6
